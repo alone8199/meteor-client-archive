@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-16T14:33:15.861793+00:00",
+  "scanned_at": "2026-12-17T10:01:16.375321+00:00",
   "sources": [
     "https://meteorclient.com/",
     "https://meteorclient.com/archive"
@@ -82,8 +82,8 @@
       "minecraft_version": "26.3",
       "api_url": "https://meteorclient.com/api/download?version=26.3",
       "available": true,
-      "bytes": 5087860,
-      "sha256": "df3c58bfdf17d2be9549033322c88b7754d1252de291c452427c1c0dbfcdebf6",
+      "bytes": 5092355,
+      "sha256": "5cc94eb7b11f70e56537033ebffe8084d0964318b38332049465a411bc579612",
       "content_type": "application/java-archive"
     }
   ]
