@@ -78,11 +78,19 @@
     },
     {
       "minecraft_version": "26.3",
-      "meteor_version": "26.3-15",
-      "filename": "historical-archive/mc-26.3__meteor-26.3-15.jar",
-      "bytes": 5082702,
-      "sha256": "0a80eb3dcfe3c0e64bc9629bdde444c4a0a187033cd5c0d608474fbac745e5fd",
+      "meteor_version": "26.3-62",
+      "filename": "historical-archive/mc-26.3__meteor-26.3-62.jar",
+      "bytes": 5092933,
+      "sha256": "6a13676724d891b7fe3a7fb6e646eeb674c87213f0fbf6d0cf28209584a98f82",
       "source": "https://meteorclient.com/api/download?version=26.3"
+    },
+    {
+      "minecraft_version": "26.4.1",
+      "meteor_version": "26.4.1-3",
+      "filename": "historical-archive/mc-26.4.1__meteor-26.4.1-3.jar",
+      "bytes": 5137838,
+      "sha256": "0efe7f2d7ceb9559e8b3ff7a28c12c7045e2b3769f610f89593aedf4743777c9",
+      "source": "https://meteorclient.com/api/download?version=26.4.1"
     }
   ]
 }
